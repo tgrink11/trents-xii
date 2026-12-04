@@ -1,0 +1,9 @@
+{
+  "name": "pltr-podcast-landing",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev-server.mjs"
+  }
+}

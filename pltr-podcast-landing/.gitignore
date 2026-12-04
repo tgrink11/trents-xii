@@ -1,0 +1,3 @@
+# The report is email-gated and this repo is public: keep it out of git.
+# It still deploys, because Vercel reads .vercelignore instead of this file.
+*.pdf
