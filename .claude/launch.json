@@ -4,8 +4,28 @@
     {
       "name": "trents-xii",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
       "port": 3000
+    },
+    {
+      "name": "pltr-podcast-landing",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "pltr-podcast-landing/dev-server.mjs"
+      ],
+      "port": 3210
+    },
+    {
+      "name": "pltr-podcast-landing-dry-run",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "--env-file=pltr-podcast-landing/.env.dry-run",
+        "pltr-podcast-landing/dev-server.mjs"
+      ],
+      "port": 3211
     }
   ]
 }

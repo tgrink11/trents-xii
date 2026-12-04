@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why Palantir Stock Might Not Double — Best of Us Investors</title>
+<meta name="description" content="A free Best of Us Investors podcast and 29-page research report on Palantir (PLTR): an A for financial health, and a price that asks for a great deal. Enter your email and we'll send you both.">
+<meta property="og:title" content="Why Palantir Stock Might Not Double">
+<meta property="og:description" content="Free podcast and 29-page research report from Best of Us Investors. Enter your email and we'll send you both.">
+<meta property="og:image" content="/podcast-thumbnail.webp">
+<style>
+  :root{
+    --navy:#174B7A; --navy-dark:#12395E; --red:#991B1F; --red-deep:#7c1518;
+    --ink:#1c2530; --muted:#5b6b7a; --line:#e2e8f0;
+    --bg:#ffffff; --bg-soft:#f4f8fc; --bg-navy:#0f2e4d;
+    --gold:#c8902a;
+    --shadow:0 10px 30px rgba(15,46,77,.10);
+    --radius:14px;
+    --maxw:1080px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  h1,h2,h3{line-height:1.15;margin:0}
+  .eyebrow{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--red)}
+
+  /* NAV */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand img{height:40px;width:auto;display:block}
+  .brand .tag{font-size:.72rem;font-weight:700;letter-spacing:.04em;color:var(--muted);border-left:1px solid var(--line);padding-left:14px}
+  .brand .tag b{color:var(--navy)} .brand .tag .r{color:var(--red)}
+  .nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;font-size:.9rem;transition:.2s;white-space:nowrap}
+  .nav-cta:hover{background:var(--navy-dark)}
+  @media(max-width:620px){.brand .tag{display:none}}
+
+  /* HERO */
+  .hero{position:relative;background:
+      radial-gradient(1100px 500px at 80% -10%, rgba(153,27,31,.22), transparent 60%),
+      linear-gradient(160deg, #0f2e4d 0%, #143a5f 55%, #102f4f 100%);
+      color:#eaf2fb;overflow:hidden}
+  .hero:after{content:"";position:absolute;inset:0;background:
+      repeating-linear-gradient(90deg, rgba(255,255,255,.03) 0 1px, transparent 1px 60px);
+      pointer-events:none}
+  .hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:72px 0 84px}
+  .hero .eyebrow{color:#ffb3b3}
+  .hero h1{font-size:2.8rem;font-weight:800;letter-spacing:-.02em;margin:16px 0 14px;color:#fff;text-wrap:balance}
+  .hero h1 em{font-style:normal;color:#ffd27a}
+  .hero p.lede{font-size:1.12rem;color:#cfe0f1;max-width:48ch;margin:0}
+  .hero .pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:600;color:#dce9f7;margin-bottom:14px}
+  .tickers{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+  .tk{font-weight:800;letter-spacing:.02em;font-size:.95rem;padding:8px 14px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);font-variant-numeric:tabular-nums}
+  .tk span{color:#9fc1e6;font-weight:600;font-size:.78rem;display:block;letter-spacing:.04em}
+
+  /* signup card */
+  .signup{background:#fff;color:var(--ink);border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.30);padding:28px;scroll-margin-top:90px}
+  .signup .badge{display:inline-block;background:#fdeeee;color:var(--red);font-weight:700;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:6px}
+  .signup h3{font-size:1.35rem;margin:14px 0 6px;color:var(--navy)}
+  .signup p{font-size:.92rem;color:var(--muted);margin:0 0 16px}
+  .signup form{display:flex;flex-direction:column;gap:10px}
+  .signup input{padding:13px 14px;border:1px solid #cdd9e5;border-radius:10px;font-size:1rem;width:100%;font-family:inherit}
+  .signup input:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(23,75,122,.15)}
+  .signup .gets{list-style:none;padding:0;margin:0 0 16px;font-size:.9rem;color:var(--ink)}
+  .signup .gets li{padding:6px 0 6px 26px;position:relative}
+  .signup .gets li:before{content:"✓";position:absolute;left:0;top:6px;color:var(--red);font-weight:800}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  .btn-red{background:var(--red);color:#fff;border:none;padding:14px 18px;border-radius:10px;font-weight:700;font-size:1rem;cursor:pointer;transition:.2s;font-family:inherit}
+  .btn-red:hover{background:var(--red-deep)}
+  .btn-red:disabled{opacity:.7;cursor:progress}
+  .btn-red:focus-visible,.nav-cta:focus-visible{outline:3px solid #ffd27a;outline-offset:2px}
+  .signup .fine{font-size:.74rem;color:#7a8a9a;margin-top:4px;text-align:center}
+  .signup .ok{display:none;background:#eef7ee;border:1px solid #cce5cc;color:#1f6b32;padding:20px;border-radius:10px;font-size:.95rem;text-align:center}
+  .signup .ok strong{display:block;font-size:1.08rem;margin-bottom:6px}
+  .signup .ok .to{font-weight:700;overflow-wrap:anywhere}
+  .signup .ok small{display:block;margin-top:10px;color:#4b7a57}
+  .err{display:none;background:#fdecec;border:1px solid #f3c2c2;color:#a12626;padding:10px 12px;border-radius:9px;font-size:.85rem;text-align:center}
+
+  @media(max-width:860px){.hero-inner{grid-template-columns:1fr;padding:54px 0 60px;gap:34px}.hero h1{font-size:2.2rem}}
+
+  /* SECTION shared */
+  section.block{padding:72px 0}
+  .center{text-align:center;max-width:720px;margin:0 auto 44px}
+  .center h2{font-size:2rem;font-weight:800;color:var(--navy);letter-spacing:-.01em;margin:12px 0;text-wrap:balance}
+  .center p{color:var(--muted);font-size:1.08rem;margin:0}
+
+  /* two-col contrast */
+  .shift{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .shift > div{padding:34px}
+  .shift .old{background:var(--bg-soft)}
+  .shift .new{background:linear-gradient(180deg,#fff, #fbfdff);border-left:4px solid var(--red)}
+  .shift h3{font-size:1.05rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:14px}
+  .shift .old h3{color:var(--navy)} .shift .new h3{color:var(--red)}
+  .shift ul{list-style:none;padding:0;margin:0}
+  .shift li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:1rem;display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+  .shift li:last-child{border-bottom:none}
+  .shift li b{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--navy-dark)}
+  .shift .new li b{color:var(--red)}
+  @media(max-width:740px){.shift{grid-template-columns:1fr}.shift .new{border-left:none;border-top:4px solid var(--red)}}
+
+  /* scenario cards */
+  .lanes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .lane{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);transition:.2s;position:relative;overflow:hidden}
+  .lane:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(15,46,77,.16)}
+  .lane:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--navy)}
+  .lane .tkr{font-weight:800;font-size:1.9rem;color:var(--navy);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+  .lane .sub{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--red);font-weight:700;margin-bottom:14px}
+  .lane h4{font-size:1.05rem;margin:0 0 8px;color:var(--ink)}
+  .lane p{font-size:.93rem;color:var(--muted);margin:0}
+  .lane .stat{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:.86rem;color:var(--navy-dark);font-weight:600}
+  .lanes-note{text-align:center;color:var(--muted);font-size:.86rem;max-width:720px;margin:26px auto 0}
+  @media(max-width:740px){.lanes{grid-template-columns:1fr}}
+
+  /* stats band */
+  .stats{background:var(--navy);color:#fff}
+  .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:48px 24px;text-align:center}
+  .stats .n{font-size:2.4rem;font-weight:800;color:#fff;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .stats .n em{font-style:normal;color:#ffd27a}
+  .stats .l{font-size:.86rem;color:#bcd3ea;margin-top:6px}
+  @media(max-width:740px){.stats .wrap{grid-template-columns:1fr 1fr;gap:30px 16px}}
+
+  /* what you get */
+  .inside{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  .inside ul{list-style:none;padding:0;margin:18px 0 0}
+  .inside li{padding:11px 0 11px 34px;position:relative;border-bottom:1px solid var(--line);font-size:1rem}
+  .inside li:before{content:"";position:absolute;left:0;top:16px;width:18px;height:18px;border-radius:50%;background:var(--bg-soft);border:2px solid var(--navy)}
+  .inside li:after{content:"";position:absolute;left:6px;top:22px;width:6px;height:6px;border-radius:50%;background:var(--red)}
+  .panel{background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .panel a.thumb{display:block;position:relative;border-radius:10px;overflow:hidden;box-shadow:var(--shadow)}
+  .panel a.thumb img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+  .panel a.thumb span{position:absolute;left:12px;bottom:12px;background:rgba(12,34,55,.88);color:#fff;font-size:.8rem;font-weight:700;padding:7px 12px;border-radius:999px}
+  .panel h4{color:var(--navy);font-size:1.1rem;margin:18px 0 6px}
+  .panel p{margin:0;color:var(--muted);font-size:.95rem}
+  @media(max-width:740px){.inside{grid-template-columns:1fr;gap:30px}}
+
+  /* final cta */
+  .final{background:linear-gradient(160deg,#0f2e4d,#143a5f);color:#fff;border-radius:20px;padding:52px;text-align:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .final:before{content:"";position:absolute;width:420px;height:420px;background:radial-gradient(circle,rgba(153,27,31,.3),transparent 60%);top:-160px;right:-120px}
+  .final h2{font-size:2rem;color:#fff;position:relative;text-wrap:balance}
+  .final p{color:#cfe0f1;max-width:52ch;margin:14px auto 26px;position:relative}
+  .final a{position:relative}
+  @media(max-width:560px){.final{padding:38px 24px}}
+
+  /* footer */
+  footer{background:#0c2237;color:#9fb4c9;padding:48px 0 30px;font-size:.9rem}
+  footer .grid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+  footer .word{font-size:1.4rem;font-weight:800;color:#fff;letter-spacing:-.01em}
+  footer .word span{color:#e0808a}
+  footer .tag2{color:#7fa0c0;font-size:.82rem;letter-spacing:.06em;margin-top:4px}
+  footer nav a{display:block;color:#bcd0e4;padding:4px 0}
+  footer nav a:hover{color:#fff}
+  .disc{border-top:1px solid #1d3a55;margin-top:30px;padding-top:20px;font-size:.76rem;color:#7f99b3;line-height:1.5}
+  .liveloud{color:#ffd27a;font-weight:800;font-style:italic;font-size:1.05rem}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <div class="brand">
+      <img src="bus-logo.png" alt="Best of Us Investors">
+      <div class="tag"><b>PRESERVE.</b> <span class="r">PROTECT.</span> <b>GROW.</b></div>
+    </div>
+    <a href="#get" class="nav-cta">Email me both →</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="pill">🎙️ New Podcast + Research Report · November 2026</span>
+      <div class="eyebrow">Palantir · NASDAQ: PLTR</div>
+      <h1>Why Palantir Stock Might <em>Not Double</em></h1>
+      <p class="lede">Palantir earns an <strong>A for financial health</strong>. The trouble is the price. In our base case the business keeps growing fast and the stock still falls short of a three-year double. The podcast and the full report show the work.</p>
+      <div class="tickers">
+        <div class="tk">A<span>Financial health</span></div>
+        <div class="tk">120.7x<span>Trailing earnings</span></div>
+        <div class="tk">22.6%<span>Modeled chance of doubling</span></div>
+      </div>
+    </div>
+
+    <!-- signup card -->
+    <div class="signup" id="get">
+      <span class="badge">Free · Sent by email</span>
+      <h3>Get the podcast and the report</h3>
+      <p>Tell us where to send them. Both arrive in one email, usually within a minute.</p>
+      <ul class="gets">
+        <li>The podcast: <em>Why Palantir Stock Might Not Double</em></li>
+        <li>The 29-page Palantir research report (PDF)</li>
+      </ul>
+      <form id="leadForm" novalidate>
+        <input id="lf_name" name="first_name" type="text" placeholder="First name" aria-label="First name" autocomplete="given-name" maxlength="60" required>
+        <input id="lf_email" name="email" type="email" placeholder="you@email.com" aria-label="Email address" autocomplete="email" maxlength="200" required>
+        <div class="hp" aria-hidden="true"><label>Company <input id="lf_company" name="company" type="text" tabindex="-1" autocomplete="off"></label></div>
+        <button type="submit" class="btn-red" id="lf_btn">Email me both →</button>
+        <div class="err" id="err1" role="alert"></div>
+        <div class="fine">Educational research only — not financial advice. We'll never sell your info.</div>
+      </form>
+      <div class="ok" id="ok1" role="status" tabindex="-1">
+        <strong>✅ Check your inbox</strong>
+        We sent the podcast link and the report to <span class="to" id="ok_to"></span>.
+        <small>Nothing after a few minutes? Look in spam or promotions, or <a href="#" id="again" style="text-decoration:underline">try a different address</a>.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE TENSION -->
+<section class="block">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">The Question</div>
+      <h2>A great business and a great stock are two different tests</h2>
+      <p>A company can execute exceptionally well while its shares disappoint, if buyers have already paid for even faster progress. Palantir passes the first test easily. The second is harder.</p>
+    </div>
+    <div class="shift">
+      <div class="old">
+        <h3>The business</h3>
+        <ul>
+          <li>Q3 2026 revenue growth <b>+95.9%</b></li>
+          <li>GAAP operating margin <b>46.9%</b></li>
+          <li>Cash plus Treasuries <b>$10.4B</b></li>
+          <li>Borrowings <b>$0</b></li>
+          <li>Net dollar retention <b>165%</b></li>
+          <li>Kerry's Rule of 40, base case <b>79.2 · Pass</b></li>
+        </ul>
+      </div>
+      <div class="new">
+        <h3>The price you pay</h3>
+        <ul>
+          <li>Price to trailing earnings <b>120.7x</b></li>
+          <li>Enterprise value to trailing revenue <b>55.5x</b></li>
+          <li>Trailing free-cash-flow yield <b>0.98%</b></li>
+          <li>Price needed to double in three years <b>$344.34</b></li>
+          <li>Base-case price in three years <b>$240</b></li>
+          <li>Multiple base earnings need to double <b>~101x</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCENARIOS -->
+<section class="block" style="background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Three of Five Scenarios</div>
+      <h2>Where the stock could be in 36 months</h2>
+      <p>The report prices five operating paths from a $172.17 reference close and gives each a weight. Here are three of them.</p>
+    </div>
+    <div class="lanes">
+      <div class="lane">
+        <div class="tkr">$240</div>
+        <div class="sub">Neutral Base · 35% weight</div>
+        <h4>Strong growth, lower multiple</h4>
+        <p>Revenue triples to $22.5 billion and earnings more than double, but the earnings multiple comes down as the company matures.</p>
+        <div class="stat">+39.4% in three years · short of a double</div>
+      </div>
+      <div class="lane">
+        <div class="tkr">$390</div>
+        <div class="sub">BUS Thesis · 20% weight</div>
+        <h4>Outstanding execution, premium kept</h4>
+        <p>Revenue reaches $30 billion at 53% operating margins, and investors still pay about 78 times earnings at the end.</p>
+        <div class="stat">+126.5% in three years · clears the double</div>
+      </div>
+      <div class="lane">
+        <div class="tkr">$45</div>
+        <div class="sub">Stress · 15% weight</div>
+        <h4>Growth slows, valuation resets</h4>
+        <p>The balance sheet stays strong. The loss comes from earnings and valuation disappointment, not a cash shortage.</p>
+        <div class="stat">−73.9% in three years</div>
+      </div>
+    </div>
+    <p class="lanes-note">Scenario prices are Best of Us Investors estimates, not company guidance. The full report covers all five cases and the assumptions behind each.</p>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap">
+    <div><div class="n"><em>A</em></div><div class="l">Overall financial health grade</div></div>
+    <div><div class="n">$261.75</div><div class="l">Probability-weighted 36-month price</div></div>
+    <div><div class="n">15.0%</div><div class="l">Annualized, vs. 26.0% needed to double</div></div>
+    <div><div class="n">72<span style="font-size:1.2rem;color:#bcd3ea"> / 100</span></div><div class="l">BUS investment score</div></div>
+  </div>
+</section>
+
+<!-- WHAT YOU GET -->
+<section class="block">
+  <div class="wrap inside">
+    <div>
+      <div class="eyebrow">In the Report</div>
+      <h2 style="font-size:2rem;color:var(--navy);margin:12px 0">29 pages, 32 research modules, one clear call</h2>
+      <ul>
+        <li>Five years of financials and the latest quarter, graded line by line</li>
+        <li>What earnings look like at a normal tax rate</li>
+        <li>A ten-year cash-flow valuation, and the growth today's price requires</li>
+        <li>Five price scenarios at 12, 24 and 36 months, with explicit probabilities</li>
+        <li>What has to happen for the stock to double</li>
+        <li>The 200-day market-risk screen and entry conditions</li>
+        <li>Risk-based position sizing and the red flags to watch</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <a class="thumb" href="#get">
+        <img src="podcast-thumbnail.webp" alt="Podcast artwork: How does PLTR support its P/E ratio?" width="1296" height="726" loading="lazy">
+        <span>▶ Sent to your inbox</span>
+      </a>
+      <h4>The podcast: Why Palantir Stock Might Not Double</h4>
+      <p>The Best of Us Investors conversation behind the report: how a company this strong can still be a hard stock to buy, and what would change the call.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="block" style="padding-top:0">
+  <div class="wrap">
+    <div class="final">
+      <div class="eyebrow" style="color:#ffb3b3">Free · Sent by Email</div>
+      <h2>Watch the podcast. Read the report.</h2>
+      <p>Enter your email and we'll send you the podcast link and the full 29-page Palantir report, so you can check the numbers yourself.</p>
+      <a href="#get" class="btn-red" style="display:inline-block;text-decoration:none;padding:15px 30px;border-radius:10px;font-weight:700">Email me both →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <div class="word">Best <span>of</span> Us <span style="color:#fff">Investors</span></div>
+        <div class="tag2">PRESERVE. PROTECT. GROW.</div>
+      </div>
+      <nav>
+        <strong style="color:#fff;display:block;margin-bottom:6px">More</strong>
+        <a href="#get">Get the podcast and report</a>
+        <a href="https://www.youtube.com/@BestofUsInvestors" target="_blank" rel="noopener">Best of Us Investors on YouTube</a>
+        <a href="https://bestofusinvestors.com">bestofusinvestors.com</a>
+      </nav>
+    </div>
+    <div style="margin-top:30px" class="liveloud">Live Loud!</div>
+    <p class="disc">Figures come from the Best of Us Investors Palantir Full Financial Health Analysis dated November 29, 2026, using the November 27, 2026 closing price of $172.17. Price targets, scenario weights, probabilities, grades and scores are Best of Us Investors estimates and analytical judgments. They are not company guidance and not calibrated forecasts. This page, the podcast and the report are educational research only. They are not investment advice or a recommendation to buy or sell any security. Past performance and projections do not guarantee future results. Investors should verify all data and consult qualified professionals before making financial decisions. © 2026 Best of Us Investors.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var form = document.getElementById('leadForm');
+  var btn  = document.getElementById('lf_btn');
+  var err  = document.getElementById('err1');
+  var ok   = document.getElementById('ok1');
+
+  function fail(msg){ err.textContent = msg; err.style.display = 'block'; }
+
+  form.addEventListener('submit', async function(e){
+    e.preventDefault();
+    err.style.display = 'none';
+
+    var name  = document.getElementById('lf_name').value.trim();
+    var email = document.getElementById('lf_email').value.trim().toLowerCase();
+    if (!name){ fail('Please enter your first name.'); document.getElementById('lf_name').focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){ fail('Please enter a valid email address.'); document.getElementById('lf_email').focus(); return; }
+
+    var orig = btn.textContent;
+    btn.disabled = true; btn.textContent = 'Sending…';
+
+    try {
+      var res = await fetch('/api/request-report', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ first_name: name, email: email, company: document.getElementById('lf_company').value })
+      });
+      var data = {};
+      try { data = await res.json(); } catch (_) {}
+      if (!res.ok || !data.ok) throw new Error(data.error || '');
+
+      document.getElementById('ok_to').textContent = email;
+      form.style.display = 'none';
+      ok.style.display = 'block';
+      ok.focus();
+    } catch (ex) {
+      fail(ex.message || 'Something went wrong. Please try again in a moment.');
+    } finally {
+      btn.disabled = false; btn.textContent = orig;
+    }
+  });
+
+  document.getElementById('again').addEventListener('click', function(e){
+    e.preventDefault();
+    ok.style.display = 'none';
+    form.style.display = 'flex';
+    document.getElementById('lf_email').focus();
+  });
+})();
+</script>
+</body>
+</html>
